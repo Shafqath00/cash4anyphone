@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100">
+  <!-- Motorola batwing M -->
+  <g transform="translate(10,10)">
+    <circle cx="40" cy="40" r="40" fill="#5C2D91"/>
+    <path fill="white" d="M40 12 C28 12 20 22 20 32 L20 68 L28 68 L28 40 C28 33 33 28 40 28 C47 28 52 33 52 40 L52 68 L60 68 L60 32 C60 22 52 12 40 12Z"/>
+  </g>
+  <text x="100" y="68" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#5C2D91">motorola</text>
+</svg>

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "LEAD-1775331668871",
+    "timestamp": "2026-04-04T19:41:08.871Z",
+    "device": "iPhone 16 Pro",
+    "variant": "256GB",
+    "condition": "excellent",
+    "quotedPrice": 740,
+    "customer": {
+      "fullName": "test",
+      "email": "test@test.com",
+      "phone": "1234567890",
+      "postcode": "s71np"
+    },
+    "message": "good condition",
+    "status": "new"
+  }
+]
